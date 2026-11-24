@@ -2,7 +2,7 @@
 
 Generated from the installed dependency tree and its package legal files.
 
-- Packages scanned: 1008
+- Packages scanned: 970
 - Review required: 0
 - Approved exceptions: 3
 
@@ -12,12 +12,12 @@ Generated from the installed dependency tree and its package legal files.
 - Apache-2.0: 29
 - BlueOak-1.0.0: 12
 - BSD-2-Clause: 5
-- BSD-3-Clause: 67
+- BSD-3-Clause: 66
 - CC0-1.0: 2
 - EPL-2.0: 1
 - ISC: 67
 - LGPL-3.0: 1
-- MIT: 819
+- MIT: 782
 - Python-2.0: 1
 - SEE LICENSE IN README.md: 1
 - Unlicense: 2
