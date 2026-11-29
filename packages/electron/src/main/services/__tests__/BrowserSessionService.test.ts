@@ -690,7 +690,7 @@ describe('BrowserSessionService.captureScreenshot', () => {
     };
     return {
       debugger: dbg,
-      capturePage: vi.fn(async () => ({ isEmpty: () => false, toPNG: () => capturePagePng })),
+      capturePage: vi.fn(async () => ({ isEmpty: (): boolean => false, toPNG: () => capturePagePng })),
       close: vi.fn(),
     };
   }
