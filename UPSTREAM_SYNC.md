@@ -1,4 +1,59 @@
-Reviewed through: 044ff88a1
+Reviewed through: ba5517c05
+
+## 2026-12-01
+Taken: e2101a1ed fix: approval prompts say what a shell command or sub-agent will do
+Taken: d30fc1469 feat: show elapsed time percentage beside usage resets
+Taken: 167ba7853 feat: show time-to-usage ratio for each quota window
+Taken: adc89f7aa fix: collapse file lists in child-session update cards
+Taken: 1d70d8548 fix: find nested sessions by title in the sidebar
+Taken: 96f210d53 fix: match Unicode session titles regardless of case in SQLite
+Taken: ef47a45e7 fix: keep non-Latin ai-actions.md headings as separate actions
+Taken: cc21a8f21 fix: phone answers reach a waiting prompt in a long session
+Taken: ba81a25ca fix: jump to the newest open question and stop replaying the jump when a pane is shown again
+Taken: 1d6c39b7b fix: keep the end in view and skip a seen question's jump when a transcript is shown again or remounted.
+Taken: 422c6d4ca fix: follow from the end past a seen question when a transcript that mounted empty gets its messages
+Taken: ff8d098bc fix: keep following past a question already shown when it becomes the newest open question later
+Taken: c2aae278d fix: stop re-scanning the workspace every second when the file watch limit is reached
+Taken: 0e1642880 fix(gemini): strip and ignore stale models allowlist for antigravity-gemini-agent
+Taken: a3bb0d159 fix: keep the watcher starting until its scan finishes when a registered path does not exist yet.
+Taken: b9d26389b fix(gemini): discover running Antigravity hub (incl. daemon metadata) in GeminiUsageService with port-rotation retry
+Taken: 224dcd6d0 feat: sign in to remote MCP servers natively, without mcp-remote or Node (license files regenerated)
+Taken: b231c8d6e fix(queue): deliver held reports without opening the session
+Taken: ba90a8ec6 test: a signed-out tracker item shows its body without team lookups
+Taken: 1ffd12a4f fix: a signed-out tracker item shows its body without waiting on team lookups
+Taken: d38af61c7 fix: stale imported MCP sign-ins no longer show as authorized
+Taken: 8c9f7683d fix: close the gaps a second review found in the remote MCP OAuth gateway
+Taken: b7107092e fix: seed a remounted tracker body editor with the latest saved text
+Taken: aa4dc8b2b fix: clamp the agent's command description on approval prompts to three lines
+Taken: 713a65dc4 fix: skip the full child-update parse for ordinary messages when grouping transcript rows
+Taken: 1b0beedbb fix: keep the collapse-message button on child session update messages
+Taken: e5f7c18b8 docs: state which child-update shapes the prefix guard recognises
+Taken: 245d9d3d9 fix: hide the elapsed suffix and limit ratio for expired usage windows
+Taken: f509b900f fix: leave the elapsed percentage and limit ratio off the Gemini usage popover
+Taken: 52cc28a0f fix: count a question as shown only once its card is aligned
+Taken: a0717a3e3 fix: keep the Gemini language server endpoint when a usage poll times out
+Taken: 2f5a7dccc fix: read Gemini usage from the known endpoint so the poll cannot spawn a server
+Taken: 3c03b437a fix: keep the existing session list during title search and only open the ancestors of nested matches
+Taken: f67c92302 fix: keep saved tree expansion and archive visibility intact during title search
+Taken: 487eef0c5 fix: commit case-only file renames on Windows
+Taken: e81b230b8 fix: keep session tree writes moving during sync
+Taken: 2483b1d3a fix: avoid repeated full-file reads for MP4 tabs
+Taken: 4c8d020d4 fix(browser): never show headless host window on macOS and use CDP screenshots
+Taken: b17a65e34 fix(editor): preserve virtual:// scheme in DocumentModelRegistry.normalizePath
+Taken: 60a50ef67 fix: preserve virtual tab IDs and unify Windows drive path aliases
+Taken: 32ac4c688 fix: capture hidden browser tabs without changing page focus
+Taken: c45dbaace test: allow the screenshot fixture to represent empty images
+Taken: fa4c43143 fix: cancel queued delivery when its recipient is archived
+Taken: a60ff7a99 fix: preserve ordinary queue delivery to archived sessions
+Taken: ba5517c05 fix: preserve tracked case-only renames in commit proposals
+Skipped: bb0ae8760 Release v0.84.5 — release chore; the fork keeps its own version and CHANGELOG
+Skipped: 6410b0fcf docs: public release notes for v0.84.5 — release chore
+Skipped: d6c157dd1 docs: IPC callers check result.success, not only try/catch — docs only
+Skipped: 907ef0d58 docs: note the fix for phone answers in long sessions — CHANGELOG only; the fork does not keep one
+Skipped: fb0bb0ea1 docs: note the fix for non-Latin AI action headings — CHANGELOG only; the fork does not keep one
+Skipped: 4c6f63a01 docs: note the fix for stale Gemini model allowlists — CHANGELOG only; the fork does not keep one
+Skipped: 98700e4c7 docs: note the fix for signed-out tracker items waiting on team lookups — CHANGELOG only; the fork does not keep one
+Skipped: 7acdc9e2f docs: move the approval-prompt description entry to Unreleased — CHANGELOG only; the fork does not keep one
 
 ## 2026-11-25
 Taken: 39645e64d fix: report archive state and comments from tracker_get (CLI gateway part only; the fork already had the tracker_get half, as upstream's own merge resolved it)
